@@ -17,6 +17,6 @@ crate-type = ["cdylib"]
 [dependencies]
 derive_more = { version = "2.1.1", features = ["from", "into"] }
 general-sam = { workspace = true }
-itertools = "0.15.0"
+itertools = "0.16.0"
 mtc-token-healing = { path = "..", features = ["pyo3"] }
 pyo3 = { workspace = true, features = ["extension-module", "generate-import-lib", "abi3-py310"] }
